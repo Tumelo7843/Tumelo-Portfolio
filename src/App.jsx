@@ -276,7 +276,7 @@ function About() {
           </p>
         </div>
         <div className="about-copy">
-          <SectionHead title="From chemical engineering to code" />
+          <SectionHead title="Curious mind. Practical builder." />
           {about.map((p, i) => (
             <p key={i} data-reveal style={{ '--delay': `${i * 80}ms` }}>{p}</p>
           ))}

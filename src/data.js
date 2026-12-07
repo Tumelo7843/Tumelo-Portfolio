@@ -35,7 +35,7 @@ export const profile = {
 }
 
 export const about = [
-  'I studied Chemical Engineering at the Cape Peninsula University of Technology, where I learned to break big systems into processes, measure them, and improve them one step at a time. I now apply that same thinking to software.',
+  'I approach software like a system: understand how everything connects, find the point of friction, and build a clear, practical solution. That systems mindset shapes the way I design interfaces, APIs and the data behind them.',
   'Before moving into development full time, I spent a year and a half in administration support at the Emergency Medical Care Services College, supporting HR system operations, performance management and skills audits, and improving how the college ran day to day.',
   'In 2025 I was selected for the mLab CodeTribe software development programme in Kimberley. Since then I have shipped a multi-store marketplace, a learning management system and a string of smaller front-end projects.',
 ]
