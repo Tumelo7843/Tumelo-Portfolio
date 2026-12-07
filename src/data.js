@@ -94,7 +94,7 @@ export const featured = [
     description:
       'Search any city for current conditions, an hourly forecast and a 7-day outlook. A small Express server keeps the API key off the client and passes requests through to OpenWeatherMap.',
     stack: ['JavaScript', 'Node.js', 'Express', 'OpenWeatherMap API'],
-    live: 'https://tumelo7843.github.io/Weather-App/',
+    live: 'https://weather-app-4q2l.onrender.com',
     code: 'https://github.com/Tumelo7843/Weather-App',
     image: weatherImg,
   },
